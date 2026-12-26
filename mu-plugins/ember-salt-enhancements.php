@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Ember & Salt enhancements
- * Description: Menu button beside Reserve on phones, and no footer social icons that lead nowhere. Built by Taje Thomas.
- * Version: 1.0.0
+ * Description: Menu button beside Reserve on phones, readable button text, headings in order, and no footer social icons that lead nowhere. Built by Taje Thomas.
+ * Version: 1.1.0
  * Author: Taje Thomas
  */
 if (!defined('ABSPATH')) { exit; }
@@ -16,7 +16,15 @@ add_filter('option_ember_biz', function ($biz) {
   return $biz;
 });
 
-// Phones: keep the menu button at the right edge, beside Reserve, instead of floating mid-header.
+// Home page facts (01 to 03) sit straight under the main heading, so make them second-level headings, styled as before.
+add_filter('render_block_core/columns', function ($html, $block) {
+  if (empty($block['attrs']['className']) || strpos($block['attrs']['className'], 'facts') === false) { return $html; }
+  return str_replace(array('<h3 class="wp-block-heading">', '</h3>'), array('<h2 class="wp-block-heading fact__title">', '</h2>'), $html);
+}, 10, 2);
+
+// Phones: keep the menu button at the right edge, beside Reserve. Buttons: a deeper ember so the white text is easy to read.
 add_action('wp_head', function () {
-  echo '<style id="ember-salt-enhancements">@media (max-width:781px){.site-header__inner .site-header__cta{margin-left:auto}.site-header__inner .site-nav{order:3}}</style>';
+  echo '<style id="ember-salt-enhancements">@media (max-width:781px){.site-header__inner .site-header__cta{margin-left:auto}.site-header__inner .site-nav{order:3}}'
+    . '.wp-block-button__link,.wp-element-button{background-color:#c94a20}.wp-block-button__link:hover,.wp-element-button:hover{background-color:#b8431d}'
+    . '.fact .fact__title{font-size:1.45rem;margin:0 0 .5rem}</style>';
 }, 30);
