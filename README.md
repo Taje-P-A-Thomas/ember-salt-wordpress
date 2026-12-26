@@ -1,5 +1,7 @@
 # Ember & Salt
 
+![CI](https://github.com/Taje-P-A-Thomas/ember-salt-wordpress/actions/workflows/ci.yml/badge.svg)
+
 WordPress theme code for the Ember & Salt site.
 
 ## Contents
