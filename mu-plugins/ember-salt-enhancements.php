@@ -4,6 +4,8 @@
  * Description: Menu button beside Reserve on phones, readable button text, headings in order, and no footer social icons that lead nowhere. Built by Taje Thomas.
  * Version: 1.1.0
  * Author: Taje Thomas
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
