@@ -32,7 +32,19 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","className":"ember-hero__media"} -->
-<div class="wp-block-column is-vertically-aligned-center ember-hero__media"><?php echo cw_image_block( 'hero-plate', 'Jerk chicken plated with charred lime and pickled scotch bonnet', array( 'class' => 'ember-hero__img', 'size' => 'large', 'align' => '' ) ); ?></div>
+<div class="wp-block-column is-vertically-aligned-center ember-hero__media">
+<?php
+echo cw_image_block(
+	'hero-plate',
+	'Jerk chicken plated with charred lime and pickled scotch bonnet',
+	array(
+		'class' => 'ember-hero__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
@@ -110,7 +122,19 @@
 <!-- wp:group {"align":"full","className":"section section--alt","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull section section--alt"><!-- wp:columns {"verticalAlignment":"center","align":"wide","className":"story"} -->
 <div class="wp-block-columns are-vertically-aligned-center alignwide story"><!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><?php echo cw_image_block( 'hearth', 'The open hearth with pimento wood burning', array( 'class' => 'rounded reveal', 'size' => 'large', 'align' => '' ) ); ?></div>
+<div class="wp-block-column is-vertically-aligned-center">
+<?php
+echo cw_image_block(
+	'hearth',
+	'The open hearth with pimento wood burning',
+	array(
+		'class' => 'rounded reveal',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","className":"story__copy"} -->
@@ -218,7 +242,19 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><?php echo cw_image_block( 'table', 'A long table set for a private dinner', array( 'class' => 'rounded reveal', 'size' => 'large', 'align' => '' ) ); ?></div>
+<div class="wp-block-column is-vertically-aligned-center">
+<?php
+echo cw_image_block(
+	'table',
+	'A long table set for a private dinner',
+	array(
+		'class' => 'rounded reveal',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->

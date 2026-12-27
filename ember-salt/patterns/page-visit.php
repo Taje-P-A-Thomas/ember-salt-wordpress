@@ -22,7 +22,19 @@
 <!-- wp:group {"align":"full","className":"section section--flush","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull section section--flush"><!-- wp:columns {"align":"wide"} -->
 <div class="wp-block-columns alignwide"><!-- wp:column {"width":"58%"} -->
-<div class="wp-block-column" style="flex-basis:58%"><?php echo cw_image_block( 'map', 'Map showing where Ember & Salt is', array( 'class' => 'rounded', 'size' => 'full', 'align' => '' ) ); ?></div>
+<div class="wp-block-column" style="flex-basis:58%">
+<?php
+echo cw_image_block(
+	'map',
+	'Map showing where Ember & Salt is',
+	array(
+		'class' => 'rounded',
+		'size'  => 'full',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column -->
 
 <!-- wp:column {"className":"panel"} -->

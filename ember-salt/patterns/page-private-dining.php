@@ -20,7 +20,19 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"full","className":"section section--flush","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull section section--flush"><?php echo cw_image_block( 'table', 'A long table set for a private dinner', array( 'class' => 'wide-image rounded', 'size' => 'full', 'align' => 'wide' ) ); ?></div>
+<div class="wp-block-group alignfull section section--flush">
+<?php
+echo cw_image_block(
+	'table',
+	'A long table set for a private dinner',
+	array(
+		'class' => 'wide-image rounded',
+		'size'  => 'full',
+		'align' => 'wide',
+	)
+);
+?>
+</div>
 <!-- /wp:group -->
 
 <!-- wp:group {"align":"full","className":"section section--tight","layout":{"type":"constrained"}} -->

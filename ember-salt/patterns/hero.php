@@ -32,7 +32,19 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","className":"ember-hero__media"} -->
-<div class="wp-block-column is-vertically-aligned-center ember-hero__media"><?php echo cw_image_block( 'hero-plate', 'Jerk chicken plated with charred lime and pickled scotch bonnet', array( 'class' => 'ember-hero__img', 'size' => 'large', 'align' => '' ) ); ?></div>
+<div class="wp-block-column is-vertically-aligned-center ember-hero__media">
+<?php
+echo cw_image_block(
+	'hero-plate',
+	'Jerk chicken plated with charred lime and pickled scotch bonnet',
+	array(
+		'class' => 'ember-hero__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
