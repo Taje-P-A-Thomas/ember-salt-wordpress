@@ -18,6 +18,9 @@ Built by Taje Thomas.
 - Spam-protected forms (hidden trap field, time check, rate limit) that save every entry in WordPress before any email is sent
 - Restaurant structured data (schema.org) for search engines
 - On phones the menu button sits beside Reserve, and footer icons that only pointed at social home pages are hidden
+- A status check: every booking, order or message gets a reference (for example EMBER-128) in its thank-you message and email, and visitors enter it with their email under the contact form to see where it stands
+- An "at a glance" dashboard widget: for every list, how many are waiting, how many came in this week and in all
+- Colours that mean the same thing everywhere: one main action colour for buttons, green for confirmed or done, amber for waiting, grey for closed, and red only for errors (all at WCAG AA contrast)
 
 ## Stack
 
@@ -43,6 +46,8 @@ ember-salt/                      the Ember & Salt block theme
       fields.php             custom fields on posts
       blocks.php             dynamic blocks
       inbox.php, forms.php   working forms: dashboard inbox, REST endpoint, spam traps
+      status-check.php       references and the visitor status check (POST /wp-json/<prefix>/v1/check)
+      dashboard.php          the "at a glance" dashboard widget
       media.php, icons.php, helpers.php, seo.php
     content.php              the demo content built on activation
   templates/, parts/         block templates and template parts

@@ -65,7 +65,7 @@
       "h3": { "typography": { "fontSize": "1.45rem" } },
       "link": { "color": { "text": "var(--wp--preset--color--gold)" }, ":hover": { "color": { "text": "var(--wp--preset--color--ember)" } } },
       "button": {
-        "color": { "background": "var(--wp--preset--color--ember)", "text": "#fff" },
+        "color": { "background": "var(--wp--preset--color--ember)", "text": "var(--wp--preset--color--coal)" },
         "border": { "radius": "999px" },
         "typography": { "fontWeight": "700", "fontSize": "0.95rem", "letterSpacing": "0.02em" },
         "spacing": { "padding": { "top": "0.95em", "bottom": "0.95em", "left": "1.7em", "right": "1.7em" } },

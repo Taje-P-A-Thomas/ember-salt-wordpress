@@ -1,7 +1,7 @@
 /* Ember & Salt — dark, warm, firelit. */
 :root {
 	--cw-accent: var(--wp--preset--color--ember, #e2572b);
-	--cw-accent-ink: #fff;
+	--cw-accent-ink: #141110; /* Coal on ember: 5:1, the brand orange stays bright. */
 	--cw-ink: var(--wp--preset--color--cream, #f4ece0);
 	--cw-muted: var(--wp--preset--color--ash, #9a9088);
 	--cw-line: #3a322d;
@@ -14,11 +14,21 @@
 	--e-sand: var(--wp--preset--color--sand, #c9bba7);
 	--e-coal-2: var(--wp--preset--color--coal-2, #1d1917);
 	--e-coal-3: var(--wp--preset--color--coal-3, #2a2421);
+	/* Status colours made for the dark room: light enough to read on coal. */
+	--cw-success: #4ade80;
+	--cw-success-bg: #12291b;
+	--cw-success-ink: #141110;
+	--cw-warn: #fbbf24;
+	--cw-warn-bg: #2c2312;
+	--cw-danger: #ff8577;
+	--cw-danger-bg: #331a17;
+	--cw-neutral: #c9bba7;
+	--cw-neutral-bg: #2a2421;
 }
 body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 .wp-site-blocks { overflow-x: clip; }
 .wp-site-blocks > * { margin-block-start: 0; }
-::selection { background: var(--cw-accent); color: #fff; }
+::selection { background: var(--cw-accent); color: var(--cw-accent-ink); }
 em { font-style: italic; color: var(--e-gold); }
 h1 em, h2 em { font-variation-settings: "SOFT" 100, "WONK" 1; }
 
@@ -154,7 +164,7 @@ h1 em, h2 em { font-variation-settings: "SOFT" 100, "WONK" 1; }
 .admin-bar .ember-menu__tabs { top: calc(4.6rem + 32px); }
 .ember-menu__tabs button { font: inherit; font-size: .9rem; font-weight: 600; color: var(--e-sand); background: transparent; border: 0; border-radius: 999px; padding: .55em 1.1em; cursor: pointer; transition: background .25s, color .25s; }
 .ember-menu__tabs button:hover { color: var(--cw-ink); }
-.ember-menu__tabs button.is-active { background: var(--cw-accent); color: #fff; }
+.ember-menu__tabs button.is-active { background: var(--cw-accent); color: var(--cw-accent-ink); }
 .ember-menu__sections { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 4.5rem; }
 .ember-menu__section[hidden] { display: none; }
 .ember-menu__head { border-bottom: 1px solid var(--cw-line); margin-bottom: 1.4rem; padding-bottom: .9rem; }
@@ -189,7 +199,7 @@ h1 em, h2 em { font-variation-settings: "SOFT" 100, "WONK" 1; }
 .ember-slot input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
 .ember-slot span { display: block; text-align: center; padding: .7em .4em; border: 1px solid var(--cw-line); border-radius: 10px; font-size: .9rem; font-weight: 600; transition: background .2s, border-color .2s, color .2s; }
 .ember-slot:hover span { border-color: var(--e-gold); }
-.ember-slot input:checked + span { background: var(--cw-accent); border-color: var(--cw-accent); color: #fff; }
+.ember-slot input:checked + span { background: var(--cw-accent); border-color: var(--cw-accent); color: var(--cw-accent-ink); }
 .ember-slot input:focus-visible + span { outline: 2px solid var(--e-gold); outline-offset: 2px; }
 .ember-slot.is-off span { opacity: .35; text-decoration: line-through; }
 .ember-slot.is-off input { cursor: not-allowed; }
