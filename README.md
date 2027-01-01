@@ -8,6 +8,15 @@ A full WordPress block theme for **Ember & Salt**, a wood-fired Caribbean kitche
 
 Built by Taje Thomas.
 
+## Screenshots
+
+From the live site, January 2027.
+
+| | |
+| --- | --- |
+| ![Home: island flavours cooked over open flame](docs/screenshots/home.jpg)<br>Home: island flavours cooked over open flame | ![Book a table with live times](docs/screenshots/book-a-table.jpg)<br>Book a table with live times |
+| ![Visit page with the new check-your-status panel](docs/screenshots/status-check.jpg)<br>Visit page with the new check-your-status panel | |
+
 ## Features
 
 - A menu built from its own content type, with sections, dietary filters (vegan, gluten-free, spicy), a second price and a "sold out today" switch
