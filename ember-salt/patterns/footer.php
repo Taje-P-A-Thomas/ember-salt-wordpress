@@ -50,7 +50,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"cw-concept"} -->
-<p class="cw-concept">Concept website by Tajé Thomas. Ember &amp; Salt is a fictional restaurant; names, prices and details are placeholders.</p>
+<p class="cw-concept">Concept website. Designed and Developed by Tajé Pierre André Thomas. Ember &amp; Salt is a fictional restaurant; names, prices and details are placeholders.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

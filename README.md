@@ -6,7 +6,7 @@ A full WordPress block theme for **Ember & Salt**, a wood-fired Caribbean kitche
 
 **Live site:** https://embersalt.42web.io
 
-Built by Taje Thomas.
+Designed and Developed by Tajé Pierre André Thomas.
 
 ## Screenshots
 
